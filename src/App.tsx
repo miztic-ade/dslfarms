@@ -525,7 +525,6 @@ function Footer() {
             <ul className="space-y-2 text-green-200">
               <li><Link to="/products" className="hover:text-white transition">Products</Link></li>
               <li><Link to="/pricing" className="hover:text-white transition">Pricing</Link></li>
-              <li><Link to="/blog" className="hover:text-white transition">Blog</Link></li>
               <li><Link to="/about" className="hover:text-white transition">About Us</Link></li>
               <li><Link to="/contact" className="hover:text-white transition">Contact</Link></li>
             </ul>
@@ -554,13 +553,13 @@ function Footer() {
           <div>
             <h4 className="font-bold text-white mb-4">Payment Methods</h4>
             <div className="flex flex-wrap gap-2">
-              <span className="bg-white/20 px-3 py-2 rounded text-sm">Remita</span>
               <span className="bg-white/20 px-3 py-2 rounded text-sm">Bank Transfer</span>
               <span className="bg-white/20 px-3 py-2 rounded text-sm">Cash on Delivery</span>
             </div>
             <div className="mt-4">
               <h5 className="font-semibold mb-2">Business Hours</h5>
-              <p className="text-green-200 text-sm">Mon - Sat: 8:00 AM - 6:00 PM</p>
+              <p className="text-green-200 text-sm">Mon - Fri: 8:00 AM - 6:00 PM</p>
+              <p className="text-green-200 text-sm">Sat - Sun: 10:00 AM - 5:00 PM</p>
             </div>
           </div>
         </div>
@@ -589,7 +588,7 @@ function HomePage() {
             alt="Fish Farm" 
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-green-900/95 via-green-800/90 to-green-700/85" />
+          <div className="absolute inset-0 bg-gradient-to-r from-green-900/47 via-green-800/47 to-green-700/47" />
         </div>
 
         {/* Animated Background Elements */}
@@ -604,19 +603,14 @@ function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
             <div className="text-white">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 bg-white/20 border border-white/30 px-4 py-2 rounded-full mb-6">
-                <div className="w-2 h-2 bg-white rounded-full animate-pulse" />
-                <span className="text-white text-sm font-semibold">🐟 Nigeria's Trusted Fish Farm</span>
-              </div>
 
               {/* Main Heading */}
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-6 leading-tight">
-                <span className="text-white">Quality</span>
+                <span className="text-green-200">Quality Catfish,</span>
                 <br />
-                <span className="text-green-300">Catfish &</span>
-                <br />
-                <span className="text-white">Aqua Equipment</span>
+                {/* <span className="text-green-500" > &</span>
+                <br /> */}
+                <span className="text-green-200">Aqua Equipment</span>
               </h1>
 
               {/* Subtitle */}
@@ -1032,7 +1026,7 @@ function HomePage() {
                   className="rounded-2xl shadow-lg w-full h-48 object-cover hover:scale-105 transition-transform"
                 />
                 <img 
-                  src="https://images.unsplash.com/photo-1585837575652-2c99d93766ca?w=400" 
+                  src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400" 
                   alt="Farm Operations" 
                   className="rounded-2xl shadow-lg w-full h-64 object-cover hover:scale-105 transition-transform"
                 />
@@ -1268,27 +1262,6 @@ function HomePage() {
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* Testimonial Stats */}
-          <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto mt-16 pt-16 border-t border-green-200">
-            <div className="text-center">
-              <div className="text-4xl font-bold text-green-700 mb-2">4.9/5</div>
-              <div className="text-gray-600">Average Rating</div>
-              <div className="flex justify-center mt-2">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={18} className="text-green-600 fill-green-600" />
-                ))}
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-green-700 mb-2">5,000+</div>
-              <div className="text-gray-600">Happy Customers</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-green-700 mb-2">98%</div>
-              <div className="text-gray-600">Would Recommend</div>
-            </div>
           </div>
         </div>
       </section>
